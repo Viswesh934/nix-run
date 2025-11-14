@@ -1,5 +1,4 @@
 # nix-run
-  <!-- NPM version -->
   A Node.js library and CLI tool to run Nix packages and expressions easily.  
 Provides a full programmatic interface to the Nix package manager, allowing JavaScript/TypeScript applications to run packages, evaluate expressions, query nixpkgs, and work with Nix flakes.
 
