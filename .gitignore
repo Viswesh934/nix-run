@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+lib/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# OS/IDE files
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+
+# Environment files
+.env
+
+# Nix-runner cache and generated files
+.nix-runner/
