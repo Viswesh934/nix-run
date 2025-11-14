@@ -1,7 +1,4 @@
 # nix-run
-
-<p align="left">
-
   <!-- NPM version -->
   <a href="https://www.npmjs.com/package/nix-run">
     <img src="https://img.shields.io/npm/v/nix-run.svg" alt="npm version">
