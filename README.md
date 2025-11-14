@@ -1,5 +1,8 @@
 # nix-run
   <!-- NPM version -->
+  A Node.js library and CLI tool to run Nix packages and expressions easily.  
+Provides a full programmatic interface to the Nix package manager, allowing JavaScript/TypeScript applications to run packages, evaluate expressions, query nixpkgs, and work with Nix flakes.
+
   <a href="https://www.npmjs.com/package/nix-run">
     <img src="https://img.shields.io/npm/v/nix-run.svg" alt="npm version">
   </a>
@@ -11,8 +14,7 @@
   <img src="https://img.shields.io/badge/TypeScript-Ready-blue.svg" alt="typescript">
 </p>
 
-A Node.js library and CLI tool to run Nix packages and expressions easily.  
-Provides a full programmatic interface to the Nix package manager, allowing JavaScript/TypeScript applications to run packages, evaluate expressions, query nixpkgs, and work with Nix flakes.
+
 
 ---
 
