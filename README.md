@@ -1,23 +1,3 @@
-<div align="center">
-  <svg width="120" height="120" viewBox="0 0 120 120">
-    <!-- 4-pointed star shuriken -->
-    <g fill=black>
-      <!-- Top point -->
-      <polygon points="60,10 55,45 65,45"/>
-      <!-- Right point -->
-      <polygon points="110,60 75,55 75,65"/>
-      <!-- Bottom point -->
-      <polygon points="60,110 65,75 55,75"/>
-      <!-- Left point -->
-      <polygon points="10,60 45,65 45,55"/>
-    </g>
-    <!-- Center circle -->
-    <circle cx="60" cy="60" r="15" fill="black"/>
-    <!-- Text -->
-
-  </svg>
-</div>
-
 # nix-run
 
 <p align="left">
