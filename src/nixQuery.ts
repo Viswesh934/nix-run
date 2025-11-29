@@ -10,12 +10,14 @@ export class NixQuery {
    * Returns parsed JSON-like data with name, attribute, version, description.
    */
   async search(query: string): Promise<Array<{ name: string; attr: string; description?: string }>> {
-    const { stdout } = await execFileAsync("nix", [
+      const { stdout } = await execFileAsync("nix", [
       "search",
       "nixpkgs",
       query,
       "--json"
-    ]);
+    ], {
+      maxBuffer: 1024 * 1024 * 10, // 10MB buffer
+    });
 
     const data = JSON.parse(stdout);
     const results: any[] = [];
@@ -43,7 +45,9 @@ export class NixQuery {
         attr,
         "--no-link",
         "--print-out-paths"
-      ]);
+      ], {
+        maxBuffer: 1024 * 1024 * 5, // 5MB buffer
+      });
 
       return stdout.trim() || null;
     } catch (err) {

@@ -1,5 +1,5 @@
 // Utility functions for nix-run
-import { execa } from "execa";
+import execa from "execa";
 
 export async function isNixInstalled() {
   try {
